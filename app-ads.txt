@@ -1,0 +1,2 @@
+# app-ads.txt for ArrowStack (Oleksii Stadnyk)
+# Paste the lines from AppLovin MAX (Account > app-ads.txt) here before release.
