@@ -1,2 +1,2 @@
-# app-ads.txt for ArrowStack (Oleksii Stadnyk)
+# app-ads.txt for Stacky Arrows (Oleksii Stadnyk)
 google.com, pub-7396344375419504, DIRECT, f08c47fec0942fa0
